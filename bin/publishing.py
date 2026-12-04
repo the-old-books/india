@@ -729,7 +729,7 @@ def ebook(book, release=False, allow_partial=False, monochrome=False):
         files['EPUB/'+name]=data
         files['EPUB/package.opf']=files['EPUB/package.opf'].replace('</manifest>',f'<item id="font-{family}" href="{name}" media-type="{media}"/></manifest>')
         files['EPUB/style.css']+=f'@font-face{{font-family:{family};src:url("{name}");}}'
-    english = (''.join(r['nt'] for r in corpus['records']) + ''.join(comments(directory).values()) + book['title']
+    english = (''.join(r['nt'] for r in corpus['records']) + book['title']
                + ''.join(chr(i) for i in range(32,127)) + '↩')
     english=english.replace('Ⓡ','R')
     coverage = cmap({'font':'FreeSerif'})
