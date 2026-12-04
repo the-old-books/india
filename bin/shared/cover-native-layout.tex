@@ -1,0 +1,17 @@
+\newfontface\OldBooksCoverNative[Renderer=HarfBuzz,Script=Brahmi,Path=../bin/fonts/]{NotoSansBrahmi-Regular.ttf}
+% Add the native-script title to the cover, above any explicit volume label.
+\let\OldBooksCoverVolume\VolumeTitle
+\renewcommand{\VolumeTitle}{%
+  {\OldBooksCoverNative\fontsize{25}{29}\selectfont\OldBooksNativeTitle\par}%
+  \ifx\OldBooksCoverVolume\empty\else
+    \vspace{.30em}\OldBooksCoverVolume
+  \fi}
+\let\OldBooksCoverPanel\LogosFrontAt
+\renewcommand{\LogosFrontAt}[4]{%
+  \begingroup
+    \pgfmathsetlengthmacro{\OldBooksCoverTitleWidth}{.77*#2*1in}%
+    \let\OldBooksCoverTitle\BookTitle
+    \renewcommand{\BookTitle}{%
+      \adjustbox{max width=\OldBooksCoverTitleWidth}{\OldBooksCoverTitle}}%
+    \OldBooksCoverPanel{#1}{#2}{#3}{#4}%
+  \endgroup}

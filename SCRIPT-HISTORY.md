@@ -1,0 +1,7 @@
+# The Letters of India
+
+The comparison begins with early West Asian writing, then shows an Aramaic specimen alongside the Indic examples. The possibility of an Aramaic connection remains a hypothesis. Brāhmī has its own regular arrangement of consonants and vowel signs and is securely attested in the edicts of Aśoka. [The Met, Alphabet Origins](https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/alphabet) · [Scuola Normale Superiore, Proto-Sinaitic](https://mnamon.sns.it/index.php?id=25&lang=en&page=Scrittura) · [Archaeological Survey of India, Inscription Gallery](https://bharatshri.asi.gov.in/gallery?lang=en) · [Brahmi encoding proposal and script history](https://www.unicode.org/L2/L2007/07342-brahmi.pdf)
+
+The Proto-Sinaitic glyph vectors come from the We The Nameless specimen collection, using `Proto-semiticA-01.svg` and `Serabit-El-Khadim-B346.svg`. The early Hebrew specimen uses the project’s reconstructed Tel Zayit hand and is set in comparative letter order. The Tel Zayit abecedary is a precursor to the distinct Paleo-Hebrew script. [Tappy et al., The Tel Zayit Abecedary](https://www.journals.uchicago.edu/doi/abs/10.1086/BASOR25066976)
+
+The Imperial Aramaic, Brāhmī, and Devanagari specimens use their corresponding Noto fonts, released under the SIL Open Font License. The lower two rows compare values through `ta`. [Noto fonts](https://github.com/notofonts/noto-fonts) · [Noto Indic fonts](https://github.com/notofonts/devanagari)

@@ -22,3 +22,16 @@ English: [Swami Sivananda (sampled wording matches; full attribution review pend
 
 From this directory: `make suite` builds the package; `make pdf`, `make ebook`, `make kdp`, `make lulu`, `make kdp-hardcover`, and `make lulu-hardcover` build individual formats. Reading PDF/EPUB accept `-bw`; paperbacks always use monochrome and hardcovers always use color. Legacy print `-bw` aliases follow the binding. `make` alone shows help. See [the shared guide](../README.md).
 <!-- logos:status:end -->
+
+## Printed verse numbers
+
+The numbers between the double dandas in the Sanskrit come from the
+source transcription. They survive in the Brāhmī display and identify
+the source verses. The heading numbers address the editable reading blocks,
+which can contain several consecutive source verses.
+
+`make check` from the India collection compares the printed numbers with
+the source chapter and verse fields and checks that all 606 reading blocks
+retain their referenced Sanskrit and English together. This validates the
+numbered pairing and text coverage. Translation wording can be collated
+separately.

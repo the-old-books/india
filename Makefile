@@ -32,6 +32,7 @@ $(REBUILDS): rebuild-%:
 
 check:
 	$(PYTHON) -B bin/logos.py validate all
+	$(PYTHON) -B bin/check_gita_references.py
 
 install: build
 	@install -d -- "$(DEST)"
