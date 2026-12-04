@@ -1,0 +1,15 @@
+/build/
+/.cache/
+/.logos-cache.lock
+__pycache__/
+/india-*/build/
+/india-*/master*.pdf
+/india-*/.logos.lock
+/india-*/build-report.json.gz
+/india-*/cover*.pdf
+/india-*/pdf/*-volume-*.pdf
+/india-*/ebook/*.epub
+/india-*/pub/**/*.pdf
+/india-*/pub/**/*-report.json*
+/india-*/pub/**/*-manifest.json*
+/.archive/
