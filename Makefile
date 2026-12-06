@@ -15,8 +15,7 @@ help:
 	    'make BOOK opens its PDF; make rebuild-BOOK typesets the editable sources.' \
 	    'make build | check | install | develop | uninstall | clean'
 
-open open-pdf: bhagavad-gita
-pdf: build/bhagavad-gita.pdf
+pdf open open-pdf: bhagavad-gita
 build: $(PDFS)
 rebuild: $(REBUILDS)
 
